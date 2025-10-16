@@ -1,0 +1,25 @@
+{
+  "created_date": "2025-10-15T23:14:00.293593",
+  "models": [
+    "ndvi_random_forest",
+    "ndvi_linear_regression",
+    "ndbi_random_forest",
+    "ndbi_linear_regression",
+    "mndwi_random_forest",
+    "mndwi_linear_regression"
+  ],
+  "model_types": {
+    "random_forest": "RandomForestRegressor with 100 estimators",
+    "linear_regression": "Linear regression for trend analysis"
+  },
+  "features_used": [
+    "month",
+    "year",
+    "time_index"
+  ],
+  "target_variables": [
+    "ndvi",
+    "ndbi",
+    "mndwi"
+  ]
+}
